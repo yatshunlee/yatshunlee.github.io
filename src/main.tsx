@@ -85,7 +85,7 @@ const PORTFOLIO_DATA = {
     {
       id: 'proj-3',
       title: 'Conditional Autoregressive Value at Risk (CAVaR)',
-      tagline: 'Models portofolio tail risk using a conditional autoregressive framework for financial time series.',
+      tagline: 'Models portfolio tail risk using a conditional autoregressive framework for financial time series.',
       category: 'Quantitative Finance',
       year: '2023',
       featured: true,
@@ -678,7 +678,7 @@ export default function App() {
           className={`mt-16 pt-8 border-t flex flex-col sm:flex-row items-center justify-between gap-4 text-xs ${theme.divider} ${theme.subtle}`}
         >
           <p>
-            © {new Date().getFullYear()} {PORTFOLIO_DATA.profile.name}. Built with clarity & care.
+            © {new Date().getFullYear()} {PORTFOLIO_DATA.profile.name}. Built with vibe.
           </p>
           <div className="flex items-center gap-4">
             <a href="#top" className="hover:underline underline-offset-4">
