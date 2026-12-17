@@ -248,7 +248,7 @@ export default function LiarsDiceCalc({ theme }: { theme: DiceCalculatorTheme })
                           style={getHeatmapCellStyle(probability)}
                           className="px-2 py-1.5"
                         >
-                          {probability.toFixed(4)}
+                          {probability.toFixed(2)}
                         </td>
                       ))}
                     </tr>
