@@ -75,7 +75,8 @@ const PORTFOLIO_DATA = {
       demoUrl: 'https://www.youtube.com/watch?v=2k56Tr0qhLI',
       repoUrl: 'https://github.com/yatshunlee/lending-club-credit-risk-analysis',
       highlights: [
-        'To find loans with high credit risk.',
+        'Analyzed loans with high credit risk.',
+        'Contributed to IRR function in https://github.com/numpy/numpy-financial',
       ],
     },
     {
