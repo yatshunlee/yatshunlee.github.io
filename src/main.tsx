@@ -9,10 +9,8 @@ import {
   Moon,
   ArrowUpRight,
   MapPin,
-  Briefcase,
   FolderKanban,
   BookOpen,
-  GraduationCap,
   Check,
   Copy,
   X,
@@ -43,12 +41,10 @@ const PORTFOLIO_DATA = {
     bio: [
       'My work sits at the intersection of engineering, mathematics, and design systems.',
       'Realizing how LLM outperforming my brain, and still, interested in how math solves real world problems.',
-      // 'Try to follow the Ocam’s razor principle in my work, and I believe that simplicity is the ultimate sophistication.',
     ],
     socials: [
       { name: 'GitHub', url: 'https://github.com/yatshunlee', icon: 'github' },
       { name: 'LinkedIn', url: 'https://hk.linkedin.com/in/yatshunlee', icon: 'linkedin' },
-      // { name: 'X / Twitter', url: 'https://x.com', icon: 'twitter' },
     ],
   },
 
@@ -99,7 +95,7 @@ const PORTFOLIO_DATA = {
     {
       id: 'proj-2',
       title: 'Market Return Prediction',
-      tagline: 'Predicts market returns using advanced statistical models, outperforming SP500.',
+      tagline: 'Predicts market returns using advanced ML methods, outperforming SP500.',
       category: 'Quantitative Finance',
       year: '2022',
       featured: true,
@@ -118,7 +114,7 @@ const PORTFOLIO_DATA = {
       year: '2022',
       featured: false,
       tags: ['PyTorch', 'OpenAI Gym', 'Reinforcement Learning'],
-      demoUrl: '',
+      demoUrl: 'https://www.youtube.com/watch?v=tmRIeSdA7N8',
       repoUrl: 'https://github.com/yatshunlee/qwop_RL',
       highlights: [
         'Completed the entire 100 metres race - better than 99% of human players.',
@@ -127,70 +123,75 @@ const PORTFOLIO_DATA = {
   ],
 
   experience: [
-    {
-      id: 'exp-4',
-      role: 'Data Engineer',
-      company: 'Millennium Management',
-      period: '2025 — Present',
-      location: 'Hong Kong',
-      summary:
-        'Working in a global data team to power data-driven decision making.',
-    },
-    {
-      id: 'exp-3',
-      role: 'Data Analyst',
-      company: 'Blue Cross Insurance, an AIA company',
-      period: '2024 — 2025',
-      location: 'Hong Kong',
-      summary:
-        'Shipped executive BI dashboards and automated ticketing workflows across core business units.',
-    },
-    {
-      id: 'exp-2',
-      role: 'Data Scientist',
-      company: 'Aviation Services Research Center, PolyU',
-      period: '2021 — 2023',
-      location: 'Hong Kong',
-      summary:
-        'Deployed computer vision and deep learning systems to automate aircraft inspection.',
-    },
-    {
-      id: 'exp-1',
-      role: 'Audiovisual Engineer',
-      company: 'SM&W Consulting',
-      period: '2019 — 2021',
-      location: 'Hong Kong',
-      summary:
-        'Engineered commercial AV systems before pivoting into software and data.',
-    },
+    // {
+    //   id: 'exp-4',
+    //   role: 'Data Engineer',
+    //   company: 'Millennium Management',
+    //   period: '2025 — Present',
+    //   location: 'Hong Kong',
+    //   summary:
+    //     'Working in a global data team to power data-driven decision making.',
+    // },
+    // {
+    //   id: 'exp-3',
+    //   role: 'Data Analyst',
+    //   company: 'Blue Cross Insurance, an AIA company',
+    //   period: '2024 — 2025',
+    //   location: 'Hong Kong',
+    //   summary:
+    //     'Shipped executive BI dashboards and automated ticketing workflows across core business units.',
+    // },
+    // {
+    //   id: 'exp-2',
+    //   role: 'Data Scientist',
+    //   company: 'Aviation Services Research Center, PolyU',
+    //   period: '2021 — 2023',
+    //   location: 'Hong Kong',
+    //   summary:
+    //     'Deployed computer vision and deep learning systems to automate aircraft inspection.',
+    // },
+    // {
+    //   id: 'exp-1',
+    //   role: 'Audiovisual Engineer',
+    //   company: 'SM&W Consulting',
+    //   period: '2019 — 2021',
+    //   location: 'Hong Kong',
+    //   summary:
+    //     'Engineered commercial AV systems before pivoting into software and data.',
+    // },
   ],
 
   education: [
-    {
-      id: 'edu-2',
-      degree: 'MSc in Data Science',
-      school: 'CityU',
-      period: '2021 — 2023',
-      location: 'Hong Kong',
-    },
-    {
-      id: 'edu-1',
-      degree: 'BEng in Mechanical Engineering',
-      school: 'PolyU',
-      period: '2015 — 2019',
-      location: 'Hong Kong',
-    },
+    // {
+    //   id: 'edu-2',
+    //   degree: 'MSc in Data Science',
+    //   school: 'CityU',
+    //   period: '2021 — 2023',
+    //   location: 'Hong Kong',
+    // },
+    // {
+    //   id: 'edu-1',
+    //   degree: 'BEng in Mechanical Engineering',
+    //   school: 'PolyU',
+    //   period: '2015 — 2019',
+    //   location: 'Hong Kong',
+    // },
   ],
 
   notes: [
     {
       id: 'note-1',
-      title: 'Why do I prefer minimalism?',
+      title: 'I pivoted my career 6 years ago',
       date: 'Dec 17, 2026',
       readTime: '1 min read',
-      summary: 'Makes everything as simple as possible, but not simpler.',
+      summary: 'Life is a random walk, and I am still learning to embrace it.',
       content: [
-        'We have too limited attention spans and time. :D',
+        '6 years ago, it was covid-19, worked for a year in the building services industry, was confused about how life goes.',
+        'People said there were lost years during the pandemic, but luckily, there was a light guiding me to a new path, full of possibilities and creativity.',
+        'I got to know about CS50 and started to learn programming, and I found my passion in there. Still remember the first "Hello World" program and the ending sentence of the course, "This is CS50".',
+        'From building a basketball shooting game using Scratch to developing a shopping cart system using Python, my hands got dirty with code, and my heart was filled with excitement.',
+        'I realized that I could create something from nothing, and that was a magical feeling.',
+        'I pivoted my career to software development, and every time I look back, I am grateful for the journey that led me here.',
       ],
     },
   ],
@@ -325,18 +326,6 @@ export default function App() {
                 className={`px-2.5 py-1.5 rounded-md transition-colors ${theme.muted} ${theme.cardHover}`}
               >
                 Work
-              </a>
-              <a
-                href="#experience"
-                className={`px-2.5 py-1.5 rounded-md transition-colors ${theme.muted} ${theme.cardHover}`}
-              >
-                Experience
-              </a>
-              <a
-                href="#education"
-                className={`px-2.5 py-1.5 rounded-md transition-colors ${theme.muted} ${theme.cardHover}`}
-              >
-                Education
               </a>
               <a
                 href="#notes"
@@ -572,70 +561,7 @@ export default function App() {
         <hr className={`my-12 border-t ${theme.divider}`} />
 
         {/* ================================================================
-            3. EXPERIENCE / TIMELINE
-           ================================================================ */}
-        <section id="experience" className="scroll-mt-20 space-y-6">
-          <div className="flex items-center gap-2">
-            <Briefcase className={`w-4 h-4 ${theme.muted}`} />
-            <h2 className="text-lg font-semibold tracking-tight">Experience</h2>
-          </div>
-
-          <div className="space-y-6">
-            {PORTFOLIO_DATA.experience.map((item) => (
-              <div
-                key={item.id}
-                className="group relative pl-5 border-l-2 transition-colors border-stone-200 dark:border-stone-800 hover:border-stone-400 dark:hover:border-stone-600"
-              >
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                  <h3 className="font-semibold text-[15px]">
-                    {item.role}{' '}
-                    <span className={`font-normal ${theme.muted}`}>· {item.company}</span>
-                  </h3>
-                  <span className={`text-xs font-mono ${theme.subtle}`}>{item.period}</span>
-                </div>
-                <p className={`mt-1.5 text-sm leading-relaxed ${theme.muted}`}>{item.summary}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <hr className={`my-12 border-t ${theme.divider}`} />
-
-        {/* ================================================================
-            4. EDUCATION
-           ================================================================ */}
-        <section id="education" className="scroll-mt-20 space-y-6">
-          <div className="flex items-center gap-2">
-            <GraduationCap className={`w-4 h-4 ${theme.muted}`} />
-            <h2 className="text-lg font-semibold tracking-tight">Education</h2>
-          </div>
-
-          <div className="space-y-6">
-            {PORTFOLIO_DATA.education.map((item) => (
-              <div
-                key={item.id}
-                className="group relative pl-5 border-l-2 transition-colors border-stone-200 dark:border-stone-800 hover:border-stone-400 dark:hover:border-stone-600"
-              >
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                  <h3 className="font-semibold text-[15px]">
-                    {item.degree}{' '}
-                    <span className={`font-normal ${theme.muted}`}>· {item.school}</span>
-                  </h3>
-                  <span className={`text-xs font-mono ${theme.subtle}`}>{item.period}</span>
-                </div>
-                <p className={`mt-1.5 flex items-center gap-1.5 text-sm ${theme.muted}`}>
-                  <MapPin className="w-3.5 h-3.5" />
-                  {item.location}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <hr className={`my-12 border-t ${theme.divider}`} />
-
-        {/* ================================================================
-            5. WRITING / NOTES (Notion Page List Style)
+            3. WRITING / NOTES (Notion Page List Style)
            ================================================================ */}
         <section id="notes" className="scroll-mt-20 space-y-4">
           <div className="flex items-center justify-between">
