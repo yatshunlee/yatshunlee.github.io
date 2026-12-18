@@ -181,6 +181,17 @@ const PORTFOLIO_DATA = {
 
   notes: [
     {
+      id: 'note-2',
+      title: '30歳でJLPTのN5を受けます',
+      date: 'Dec 18, 2026',
+      readTime: '1 min read',
+      summary: 'As a side hustle...',
+      content: [
+        'Inspried by ultralearning, Anki tool, I decided to make a tool to help study vocab, grammar.',
+        'Link: https://yatshunlee.github.io/learn-japanese',
+      ],
+    },
+    {
       id: 'note-1',
       title: 'I pivoted my career 6 years ago',
       date: 'Dec 17, 2026',
