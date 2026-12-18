@@ -773,7 +773,23 @@ export default function App() {
 
             <div className={`space-y-4 text-sm sm:text-[15px] leading-relaxed ${theme.muted}`}>
               {activeNote.content.map((para, idx) => (
-                <p key={idx}>{para}</p>
+                <p key={idx}>
+                  {para.split(/(https?:\/\/\S+)/g).map((part, partIdx) =>
+                    /^https?:\/\//i.test(part) ? (
+                      <a
+                        key={partIdx}
+                        href={part}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline underline-offset-2"
+                      >
+                        {part}
+                      </a>
+                    ) : (
+                      part
+                    ),
+                  )}
+                </p>
               ))}
             </div>
 
