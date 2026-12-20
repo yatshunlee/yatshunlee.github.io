@@ -50,10 +50,24 @@ const PORTFOLIO_DATA = {
 
   projects: [
     {
+      id: 'proj-6',
+      title: 'Japanese Learning Tool',
+      tagline: 'benkyoushimasu!',
+      category: 'Community Project',
+      year: '2026',
+      featured: false,
+      tags: ['Japanese', 'Vibecoding'],
+      demoUrl: 'https://yatshunlee.github.io/learn-japanese',
+      repoUrl: 'https://github.com/yatshunlee/learn-japanese',
+      highlights: [
+        'Learning Japanese as a side hustle.',
+      ],
+    },
+    {
       id: 'proj-5',
       title: 'Liar Dice Calculator',
       tagline: 'Try not to touch my beer until it is hot.',
-      category: 'Data Analytics',
+      category: 'Community Project',
       year: '2024',
       featured: false,
       tags: ['Statistics'],
@@ -187,8 +201,10 @@ const PORTFOLIO_DATA = {
       readTime: '1 min read',
       summary: 'As a side hustle...',
       content: [
-        'Inspried by ultralearning, Anki tool, I decided to make a tool to help study vocab, grammar.',
+        'Inspired by ultralearning, Anki tool, I decided to make a tool to help study vocab, grammar.',
         'Link: https://yatshunlee.github.io/learn-japanese',
+        'Utilizing socratic tutor skill by Jane Street with Muse AI also helps!',
+        'Link: https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md',
       ],
     },
     {
